@@ -1,0 +1,1480 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>2027 원천징수 2.2% 실수령 계산기 (무료) | 프리랜서·강사·뷰티샵</title>
+<meta name="description" content="2027년 1월 1일부터 바뀌는 원천징수 2.2%를 5초 만에 계산. 프리랜서 계약금, 학원·PT 강사료, 미용실·네일 인센티브의 2.2%와 3.3% 실수령액을 무료로 비교하세요. 회원가입·서버 전송 없음.">
+<meta name="keywords" content="원천징수 2.2%, 2027 원천징수, 원천징수 계산기, 실수령 계산기, 3.3% 비교, 프리랜서 세금, 학원 강사료 정산, 미용실 디자이너 정산, 면세 사업장현황신고">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 원천징수 2.2% 실수령 계산기 (무료) | 프리랜서·강사·뷰티샵">
+<meta property="og:description" content="2027년부터 인적용역 원천징수 3.3% → 2.2%. 내 실수령액을 2.2%와 3.3%로 나란히 계산해 보세요. 가입·서버 전송 없이 브라우저에서 바로 동작합니다.">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://sssss2689s-rgb.github.io/tax22-hub/">
+<meta property="og:url" content="https://sssss2689s-rgb.github.io/tax22-hub/">
+<!-- 배포 주소: https://sssss2689s-rgb.github.io/tax22-hub/ -->
+<style>
+  :root {
+    --ink: #0f172a;
+    --slate: #334155;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --line-soft: #eef2f7;
+    --bg: #f3f6fb;
+    --card: #ffffff;
+    --indigo: #1e2a4a;
+    --indigo-2: #312e81;
+    --emerald: #047857;
+    --emerald-2: #10b981;
+    --emerald-soft: #ecfdf5;
+    --emerald-pale: #f4fbf8;
+    --emerald-line: #a7f3d0;
+    --amber: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --radius: 18px;
+    --shadow: 0 12px 32px rgba(15, 23, 42, .08), 0 2px 6px rgba(15, 23, 42, .04);
+    --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕",
+            "Noto Sans KR", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--ink);
+    background:
+      radial-gradient(1000px 420px at 90% -120px, rgba(16, 185, 129, .10), transparent 60%),
+      radial-gradient(880px 420px at 0% 10%, rgba(49, 46, 129, .06), transparent 55%),
+      var(--bg);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  [hidden] { display: none !important; }
+  .skip {
+    position: absolute; left: -9999px; top: 0; background: #fff; color: var(--ink);
+    padding: 10px 14px; border-radius: 10px; z-index: 20; font-weight: 700;
+  }
+  .skip:focus { left: 12px; top: 12px; }
+
+  /* ---------- hero ---------- */
+  .hero {
+    background: linear-gradient(135deg, #111c3a 0%, #1e2f5c 52%, #0f5a4a 130%);
+    color: #fff;
+    padding: 42px 18px 74px;
+  }
+  .hero-inner { max-width: 980px; margin: 0 auto; }
+  .badge {
+    display: inline-block;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #c8f5e3;
+    background: rgba(255, 255, 255, .10);
+    border: 1px solid rgba(255, 255, 255, .22);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .hero h1 {
+    margin: 16px 0 12px;
+    font-size: clamp(25px, 4.6vw, 40px);
+    line-height: 1.24;
+    letter-spacing: -.02em;
+    font-weight: 800;
+  }
+  .hero h1 .hl { color: #6ee7b7; }
+  .hero-sub {
+    margin: 0;
+    max-width: 660px;
+    color: #cbdedb;
+    font-size: 15px;
+  }
+  .hero-sub b { color: #e6fff5; }
+  .trust {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    font-size: 13.5px;
+    color: #d7f0e8;
+  }
+  .trust li { display: inline-flex; align-items: center; gap: 7px; }
+  .tick {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 17px; height: 17px; border-radius: 50%;
+    background: rgba(110, 231, 183, .22);
+    color: #6ee7b7; font-size: 11px; font-weight: 900; flex: none;
+  }
+
+  /* ---------- layout ---------- */
+  .wrap { max-width: 980px; margin: -44px auto 0; padding: 0 14px 36px; }
+
+  /* ---------- tabs ---------- */
+  .tabs {
+    display: flex;
+    gap: 6px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 6px;
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 16px;
+  }
+  .tab-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--slate);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 11px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+    flex: 1 0 auto;
+    transition: background .15s, color .15s;
+  }
+  .tab-btn:hover { background: var(--line-soft); }
+  .tab-btn.active { background: var(--indigo); color: #fff; box-shadow: 0 4px 12px rgba(30, 42, 74, .25); }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 24px 24px 22px;
+    margin-bottom: 18px;
+  }
+  .panel h2 {
+    margin: 0 0 4px;
+    font-size: 21px;
+    letter-spacing: -.01em;
+    color: var(--indigo);
+  }
+  .lead { margin: 2px 0 14px; color: var(--muted); font-size: 14.5px; }
+
+  /* ---------- controls ---------- */
+  .seg {
+    display: inline-flex;
+    background: #eef2f7;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 4px;
+    gap: 4px;
+    margin: 4px 0 16px;
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+  .seg-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--slate);
+    font: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 8px 15px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background .15s, color .15s, box-shadow .15s;
+  }
+  .seg-btn.active { background: var(--indigo); color: #fff; box-shadow: 0 3px 8px rgba(30, 42, 74, .22); }
+
+  .field-label { display: block; font-size: 13.5px; font-weight: 700; color: var(--indigo); margin: 0 0 6px; }
+  .money-input {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1.5px solid var(--line);
+    background: #fbfcfe;
+    border-radius: 14px;
+    padding: 9px 14px;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .money-input:focus-within { border-color: var(--emerald-2); box-shadow: 0 0 0 4px rgba(16, 185, 129, .14); }
+  .money-input input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    font-size: clamp(20px, 3.6vw, 26px);
+    font-weight: 800;
+    color: var(--ink);
+    text-align: right;
+    letter-spacing: -.01em;
+    font-variant-numeric: tabular-nums;
+    outline: none;
+    padding: 0;
+  }
+  .money-input .unit, .stepper .unit { font-size: 14px; font-weight: 700; color: var(--muted); flex: none; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+  .chip {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--indigo);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background .15s, border-color .15s;
+  }
+  .chip:hover { background: var(--emerald-soft); border-color: var(--emerald-line); }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; margin-bottom: 6px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px 16px; margin-bottom: 6px; }
+  .grid-2 > div, .grid-3 > div { min-width: 0; }
+
+  .stepper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1.5px solid var(--line);
+    background: #fbfcfe;
+    border-radius: 14px;
+    padding: 6px 10px;
+  }
+  .stepper input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--ink);
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+    outline: none;
+  }
+  .step-btn {
+    appearance: none;
+    flex: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--indigo);
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .step-btn:hover { background: var(--emerald-soft); border-color: var(--emerald-line); }
+  .stepper .unit { white-space: nowrap; }
+
+  .more {
+    margin: 8px 0 4px;
+    border: 1px dashed var(--line);
+    border-radius: 12px;
+    padding: 10px 14px;
+    background: #fafbfd;
+  }
+  .more summary { cursor: pointer; font-size: 13.5px; font-weight: 700; color: var(--slate); }
+  .more .grid-2 { margin-top: 12px; }
+
+  /* ---------- results ---------- */
+  .result-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .res {
+    background: #f7f9fc;
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    padding: 13px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+  }
+  .res-label { font-size: 12.5px; font-weight: 700; color: var(--muted); }
+  .res > span:last-child, .res strong {
+    font-size: clamp(17px, 2.5vw, 20px);
+    font-weight: 800;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.01em;
+  }
+  .res-main { background: linear-gradient(135deg, #e8f7f1, #f4fbf8); border-color: var(--emerald-line); }
+  .res-main strong { font-size: clamp(23px, 4.8vw, 32px); color: var(--emerald); line-height: 1.2; }
+
+  .fine { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+  .note {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: var(--slate);
+    background: var(--emerald-pale);
+    border: 1px solid var(--emerald-line);
+    border-radius: 12px;
+    padding: 10px 13px;
+    line-height: 1.65;
+  }
+
+  /* ---------- compare ---------- */
+  .cmp { margin-top: 18px; }
+  .cmp h3 { margin: 0 0 8px; font-size: 15px; color: var(--indigo); }
+  .cmp-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .cmp-table th, .cmp-table td {
+    border: 1px solid var(--line);
+    padding: 9px 10px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+  }
+  .cmp-table thead th { background: #f1f5f9; color: var(--slate); font-size: 12.5px; text-align: center; }
+  .cmp-table tbody th { text-align: left; font-weight: 700; color: var(--slate); background: #fbfcfe; font-size: 13px; }
+  .cmp-table td:first-of-type { color: var(--emerald); font-weight: 800; background: #f6fdfa; }
+  .cmp-table td:last-child { color: var(--slate); font-weight: 700; }
+  .diff-line {
+    margin: 10px 0 0;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--emerald);
+    background: var(--emerald-soft);
+    border: 1px solid var(--emerald-line);
+    border-radius: 10px;
+    padding: 9px 12px;
+  }
+
+  /* ---------- dday ---------- */
+  .dday {
+    margin-top: 16px;
+    border: 1px solid var(--amber-line);
+    background: var(--amber-bg);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .dday-top { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; }
+  .dday-label { font-size: 13px; font-weight: 700; color: var(--amber); }
+  .dday-top strong { font-size: 20px; font-weight: 800; color: #78350f; font-variant-numeric: tabular-nums; }
+  .pill {
+    display: inline-block;
+    background: #b45309;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-variant-numeric: tabular-nums;
+  }
+  .dday p { margin: 8px 0 0; font-size: 13px; color: #7c4a12; line-height: 1.65; }
+
+  /* ---------- copy ---------- */
+  .copy-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin-top: 16px; }
+  .copy-btn {
+    appearance: none;
+    border: 0;
+    background: var(--indigo);
+    color: #fff;
+    font: inherit;
+    font-size: 14.5px;
+    font-weight: 800;
+    padding: 12px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 5px 14px rgba(30, 42, 74, .22);
+    transition: background .15s, transform .15s;
+  }
+  .copy-btn:hover { background: #2b3a63; transform: translateY(-1px); }
+  .copy-state { font-size: 13px; font-weight: 700; color: var(--emerald); }
+  .fallback {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 12px;
+    font: inherit;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--slate);
+    background: #fbfcfe;
+    resize: vertical;
+  }
+
+  /* ---------- kits ---------- */
+  .kits { margin-top: 26px; }
+  .kits-head h2 { margin: 0 0 6px; font-size: 22px; color: var(--indigo); letter-spacing: -.01em; }
+  .kit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+  .kit-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 20px 18px 18px;
+    display: flex;
+    flex-direction: column;
+  }
+  .kit-tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--emerald);
+    background: var(--emerald-soft);
+    border: 1px solid var(--emerald-line);
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .kit-card h3 { margin: 10px 0 4px; font-size: 17px; line-height: 1.35; color: var(--indigo); letter-spacing: -.01em; }
+  .kit-sub { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.55; }
+  .kit-price { margin: 10px 0 8px; font-size: 14px; color: var(--slate); }
+  .kit-price b { font-size: 19px; color: var(--emerald); font-weight: 800; }
+  .kit-price s { color: var(--muted); font-size: 12.5px; margin-left: 4px; }
+  .kit-list { margin: 0 0 12px; padding: 0 0 0 18px; font-size: 13px; color: var(--slate); line-height: 1.65; }
+  .kit-list li { margin-bottom: 4px; }
+  .kit-opt { margin: 0 0 12px; font-size: 12px; color: var(--muted); line-height: 1.55; }
+  .kit-btn {
+    margin-top: auto;
+    appearance: none;
+    width: 100%;
+    border: 1.5px solid var(--indigo);
+    background: #fff;
+    color: var(--indigo);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 11px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background .15s, color .15s;
+  }
+  .kit-btn:hover { background: var(--indigo); color: #fff; }
+  .kit-status { margin: 8px 0 0; min-height: 18px; font-size: 12.5px; font-weight: 700; color: var(--amber); }
+
+  /* ---------- footer ---------- */
+  .foot {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 4px 18px 44px;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+  .foot p { margin: 0 0 8px; }
+  .foot-law b { color: var(--slate); }
+  .foot-warn {
+    color: var(--slate);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--amber);
+    border-radius: 10px;
+    padding: 10px 13px;
+    font-weight: 700;
+  }
+
+  button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible, a:focus-visible {
+    outline: 3px solid rgba(16, 185, 129, .5);
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 760px) {
+    .hero { padding: 32px 16px 64px; }
+    .wrap { margin-top: -40px; padding: 0 10px 28px; }
+    .card { padding: 18px 14px 16px; border-radius: 16px; }
+    .tabs { border-radius: 14px; flex-wrap: wrap; overflow-x: visible; }
+    .tab-btn { font-size: 13px; padding: 10px 10px; flex: 1 1 calc(50% - 6px); }
+    .tab-btn:last-child { flex-basis: 100%; }
+    .result-grid { grid-template-columns: 1fr; }
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    .kit-grid { grid-template-columns: 1fr; }
+    .cmp-table { font-size: 13px; }
+    .cmp-table th, .cmp-table td { padding: 8px 7px; }
+    .panel h2 { font-size: 19px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#calc">계산기로 바로 가기</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="badge">무료 계산기 · 회원가입 없음 · 입력값 서버 전송 없음</p>
+    <h1>2027년 1월 1일부터 바뀌는 <span class="hl">2.2%</span> 원천징수,<br>내 실수령액 5초 확인</h1>
+    <p class="hero-sub">프리랜서 계약금, 학원·PT 강사료, 미용실·네일 인센티브를 <b>2.2%</b>와 <b>3.3%</b>로 나란히 계산해 실수령액 차이를 바로 보여드려요. 입력한 금액은 이 브라우저 안에서만 계산되고 어디에도 전송·저장되지 않습니다.</p>
+    <ul class="trust">
+      <li><span class="tick" aria-hidden="true">✓</span>회원가입·로그인 없음</li>
+      <li><span class="tick" aria-hidden="true">✓</span>서버 전송·쿠키·추적 없음</li>
+      <li><span class="tick" aria-hidden="true">✓</span>외부 폰트·광고 없이 파일 하나로 동작</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap" id="calc">
+
+  <nav class="tabs" role="tablist" aria-label="업종별 계산기 선택">
+    <button type="button" class="tab-btn active" id="tab1" role="tab" aria-selected="true" aria-controls="panel1">프리랜서·1인 사업자</button>
+    <button type="button" class="tab-btn" id="tab2" role="tab" aria-selected="false" aria-controls="panel2">학원·교습소·PT 강사</button>
+    <button type="button" class="tab-btn" id="tab3" role="tab" aria-selected="false" aria-controls="panel3">미용실·네일·에스테틱</button>
+  </nav>
+
+  <!-- ===================== 탭 1: 프리랜서·1인 사업자 ===================== -->
+  <section class="card panel" id="panel1" role="tabpanel" aria-labelledby="tab1">
+    <div class="panel-head">
+      <h2>프리랜서·1인 사업자 원천징수 계산</h2>
+      <p class="lead">세전 계약금과 월 건수를 넣으면 2.2%와 3.3%의 원천징수·지방소득세·실수령액을 바로 비교해 드려요.</p>
+    </div>
+
+    <div class="seg" role="group" aria-label="내게 적용되는 세율 선택">
+      <button type="button" class="seg-btn active" id="t1rate22" aria-pressed="true">2027년 기본 · 2.2%</button>
+      <button type="button" class="seg-btn" id="t1rate33" aria-pressed="false">3.3% 유지 업종</button>
+    </div>
+
+    <label class="field-label" for="t1gross">세전 계약금 (공급가액 · 1건 기준)</label>
+    <div class="money-input">
+      <input id="t1gross" type="text" inputmode="numeric" autocomplete="off" value="3,000,000" aria-describedby="t1break">
+      <span class="unit">원</span>
+    </div>
+    <div class="chips" aria-label="계약금 빠른 선택">
+      <button type="button" class="chip t1chip" data-value="1000000" data-input="t1gross">100만</button>
+      <button type="button" class="chip t1chip" data-value="2000000" data-input="t1gross">200만</button>
+      <button type="button" class="chip t1chip" data-value="3000000" data-input="t1gross">300만</button>
+      <button type="button" class="chip t1chip" data-value="5000000" data-input="t1gross">500만</button>
+      <button type="button" class="chip t1chip" data-value="10000000" data-input="t1gross">1,000만</button>
+    </div>
+
+    <div style="margin-top:14px">
+      <label class="field-label" for="t1count">월 건수 (같은 금액의 반복 계약)</label>
+      <div class="stepper" style="max-width:280px">
+        <button type="button" class="step-btn" id="t1minus" aria-label="월 건수 1 줄이기">−</button>
+        <input id="t1count" type="text" inputmode="numeric" autocomplete="off" value="1" aria-label="월 건수">
+        <button type="button" class="step-btn" id="t1plus" aria-label="월 건수 1 늘리기">+</button>
+        <span class="unit">건 / 월</span>
+      </div>
+    </div>
+
+    <div class="result-grid" aria-live="polite">
+      <div class="res res-main">
+        <span class="res-label" id="t1mainlabel">실수령액 (2.2% 적용 · 월)</span>
+        <strong id="t1main">2,934,000원</strong>
+      </div>
+      <div class="res">
+        <span class="res-label">월 지급 총액 (세전)</span>
+        <span id="t1monthgross">3,000,000원</span>
+      </div>
+      <div class="res">
+        <span class="res-label" id="t1taxlabel">원천징수 2.2% (월)</span>
+        <span id="t1monthtax">66,000원</span>
+      </div>
+    </div>
+    <p class="fine" id="t1break">구성: 소득세 2.0% 60,000원 + 지방소득세 0.2% 6,000원 (합산 후 10원 미만 절사)</p>
+
+    <div class="cmp">
+      <h3>2.2% vs 3.3% 비교</h3>
+      <table class="cmp-table">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2.2% (2027년 기본)</th><th scope="col">3.3% (유지 업종·이전 지급분)</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">원천징수 (월)</th><td id="t1c22tax">66,000원</td><td id="t1c33tax">99,000원</td></tr>
+          <tr><th scope="row">실수령 (월)</th><td id="t1c22net">2,934,000원</td><td id="t1c33net">2,901,000원</td></tr>
+          <tr><th scope="row">실수령 (연, ×12)</th><td id="t1c22year">35,208,000원</td><td id="t1c33year">34,812,000원</td></tr>
+        </tbody>
+      </table>
+      <p class="diff-line" id="t1diff">2.2% 적용 시 3.3%보다 월 33,000원 · 연 396,000원 더 받아요.</p>
+    </div>
+
+    <p class="note">2.2%는 2027년 1월 1일 이후 <b>지급분</b>부터 적용됩니다(일한 날이 아니라 지급일 기준). 의료보건 용역, 보험모집인, 방문판매원, 음료품 계약배달 판매원 등 3.3% 유지 대상은 위에서 "3.3% 유지 업종"을 선택해 비교해 보세요.</p>
+
+    <div class="copy-row">
+      <button type="button" class="copy-btn" id="t1copy">계산 결과 복사 (카톡 붙여넣기용)</button>
+      <span class="copy-state" id="t1copystate" role="status"></span>
+    </div>
+    <textarea class="fallback" id="t1fallback" rows="8" readonly hidden aria-label="복사용 계산 결과"></textarea>
+  </section>
+
+  <!-- ===================== 탭 2: 학원·교습소·PT 강사 ===================== -->
+  <section class="card panel" id="panel2" role="tabpanel" aria-labelledby="tab2" hidden>
+    <div class="panel-head">
+      <h2>학원·교습소·PT 강사료 정산</h2>
+      <p class="lead">강사 수와 1인당 월 수업시간·시급을 넣으면 2.2%와 3.3%의 지급 총액·원천징수 합계·실지급을 비교해 드려요. 지급자(원장) 관점의 원천세 차액도 함께 보여드립니다.</p>
+    </div>
+
+    <div class="grid-3">
+      <div>
+        <label class="field-label" for="t2n">강사 수</label>
+        <div class="stepper">
+          <button type="button" class="step-btn" id="t2nminus" aria-label="강사 수 1 줄이기">−</button>
+          <input id="t2n" type="text" inputmode="numeric" autocomplete="off" value="3" aria-label="강사 수">
+          <button type="button" class="step-btn" id="t2nplus" aria-label="강사 수 1 늘리기">+</button>
+          <span class="unit">명</span>
+        </div>
+      </div>
+      <div>
+        <label class="field-label" for="t2h">강사 1인당 월 수업시간</label>
+        <div class="money-input">
+          <input id="t2h" type="text" inputmode="decimal" autocomplete="off" value="60">
+          <span class="unit">시간</span>
+        </div>
+      </div>
+      <div>
+        <label class="field-label" for="t2w">시급</label>
+        <div class="money-input">
+          <input id="t2w" type="text" inputmode="numeric" autocomplete="off" value="30,000">
+          <span class="unit">원</span>
+        </div>
+      </div>
+    </div>
+    <div class="chips" aria-label="시급 빠른 선택">
+      <button type="button" class="chip t2chip" data-value="15000" data-input="t2w">시급 1.5만</button>
+      <button type="button" class="chip t2chip" data-value="20000" data-input="t2w">2만</button>
+      <button type="button" class="chip t2chip" data-value="30000" data-input="t2w">3만</button>
+      <button type="button" class="chip t2chip" data-value="40000" data-input="t2w">4만</button>
+      <button type="button" class="chip t2chip" data-value="50000" data-input="t2w">5만</button>
+    </div>
+
+    <div class="result-grid" aria-live="polite">
+      <div class="res res-main">
+        <span class="res-label" id="t2mainlabel">실지급 총액 (2.2% 적용 · 월)</span>
+        <strong id="t2main">5,281,200원</strong>
+      </div>
+      <div class="res">
+        <span class="res-label">지급 총액 (세전 · 월)</span>
+        <span id="t2gross">5,400,000원</span>
+      </div>
+      <div class="res">
+        <span class="res-label" id="t2taxlabel">원천징수 합계 (2.2% · 월)</span>
+        <span id="t2tax">118,800원</span>
+      </div>
+    </div>
+    <p class="fine" id="t2break">강사 1인당 세전 1,800,000원 → 소득세 36,000원 + 지방소득세 3,600원 = 원천징수 39,600원 (1인당, 10원 미만 절사)</p>
+
+    <div class="cmp">
+      <h3>2.2% vs 3.3% 비교 (월, 강사 전체)</h3>
+      <table class="cmp-table">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2.2% (2027년 기본)</th><th scope="col">3.3% (유지 업종·이전 지급분)</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">지급 총액 (세전)</th><td id="t2c22gross">5,400,000원</td><td id="t2c33gross">5,400,000원</td></tr>
+          <tr><th scope="row">원천징수 합계</th><td id="t2c22tax">118,800원</td><td id="t2c33tax">178,200원</td></tr>
+          <tr><th scope="row">실지급 (월)</th><td id="t2c22net">5,281,200원</td><td id="t2c33net">5,221,800원</td></tr>
+          <tr><th scope="row">실지급 (연, ×12)</th><td id="t2c22year">63,374,400원</td><td id="t2c33year">62,661,600원</td></tr>
+        </tbody>
+      </table>
+      <p class="diff-line" id="t2diff">2.2% 적용 시 원천징수가 월 59,400원 줄고, 강사 실지급은 월 59,400원 늘어요 (연 712,800원). 지급 총액(세전)은 같습니다.</p>
+    </div>
+
+    <div class="dday" aria-live="polite">
+      <div class="dday-top">
+        <span class="dday-label">면세 사업장현황신고 마감</span>
+        <strong id="t2ddaydate">2027-02-10</strong>
+        <span class="pill" id="t2ddaybadge">D-45</span>
+      </div>
+      <p id="t2ddaytext">다음 면세 사업장현황신고 마감까지 45일 남았어요. 학원·교습소 등 교육서비스 면세사업자는 매년 2월 10일까지 전년도 수입금액을 신고합니다(소득세법 제78조). 과세 사업장은 부가가치세 신고 일정을 따로 확인하세요.</p>
+    </div>
+
+    <p class="note">강사·관리사가 일반 인적용역 사업소득자라면 2027년 지급분부터 2.2%가 적용됩니다. 비율제·건당·고정급 등 정산 방식이 섞여 있다면 아래 전체 키트(웹앱)에서 직원별로 계산해 보세요.</p>
+
+    <div class="copy-row">
+      <button type="button" class="copy-btn" id="t2copy">계산 결과 복사 (카톡 붙여넣기용)</button>
+      <span class="copy-state" id="t2copystate" role="status"></span>
+    </div>
+    <textarea class="fallback" id="t2fallback" rows="8" readonly hidden aria-label="복사용 계산 결과"></textarea>
+  </section>
+
+  <!-- ===================== 탭 3: 미용실·네일·에스테틱 ===================== -->
+  <section class="card panel" id="panel3" role="tabpanel" aria-labelledby="tab3" hidden>
+    <div class="panel-head">
+      <h2>미용실·네일·에스테틱 디자이너 정산</h2>
+      <p class="lead">시술·제품 매출과 할인 부담 방식을 넣으면 디자이너 지급액(인센티브)과 2.2%·3.3% 실지급 차이를 계산해 드려요.</p>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <label class="field-label" for="t3sales">시술 매출 (할인 전)</label>
+        <div class="money-input">
+          <input id="t3sales" type="text" inputmode="numeric" autocomplete="off" value="8,000,000">
+          <span class="unit">원</span>
+        </div>
+      </div>
+      <div>
+        <label class="field-label" for="t3rate">시술 인센티브 요율 (%)</label>
+        <div class="money-input">
+          <input id="t3rate" type="text" inputmode="decimal" autocomplete="off" value="40">
+          <span class="unit">%</span>
+        </div>
+      </div>
+      <div>
+        <label class="field-label" for="t3psales">제품 판매 매출</label>
+        <div class="money-input">
+          <input id="t3psales" type="text" inputmode="numeric" autocomplete="off" value="400,000">
+          <span class="unit">원</span>
+        </div>
+      </div>
+      <div>
+        <label class="field-label" for="t3prate">제품 인센티브 요율 (%)</label>
+        <div class="money-input">
+          <input id="t3prate" type="text" inputmode="decimal" autocomplete="off" value="10">
+          <span class="unit">%</span>
+        </div>
+      </div>
+      <div>
+        <label class="field-label" for="t3disc">할인 금액</label>
+        <div class="money-input">
+          <input id="t3disc" type="text" inputmode="numeric" autocomplete="off" value="100,000">
+          <span class="unit">원</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="field-label" id="t3ownerlabel">할인 부담</p>
+    <div class="seg" role="group" aria-labelledby="t3ownerlabel">
+      <button type="button" class="seg-btn active" id="t3owner0" aria-pressed="true">매장 부담</button>
+      <button type="button" class="seg-btn" id="t3owner1" aria-pressed="false">디자이너 부담</button>
+      <button type="button" class="seg-btn" id="t3owner2" aria-pressed="false">반반</button>
+    </div>
+    <p class="fine">"매장 부담"은 할인액이 디자이너 인센티브 기준에서 빠지지 않고, "디자이너 부담"은 전액, "반반"은 절반이 빠집니다.</p>
+
+    <details class="more">
+      <summary>재료비·제품 원가까지 반영하기 (선택)</summary>
+      <div class="grid-2">
+        <div>
+          <label class="field-label" for="t3mat">시술 재료비 합계 (모르면 0)</label>
+          <div class="money-input">
+            <input id="t3mat" type="text" inputmode="numeric" autocomplete="off" value="0">
+            <span class="unit">원</span>
+          </div>
+        </div>
+        <div>
+          <label class="field-label" for="t3pmat">제품 원가 (매입가, 모르면 0)</label>
+          <div class="money-input">
+            <input id="t3pmat" type="text" inputmode="numeric" autocomplete="off" value="0">
+            <span class="unit">원</span>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <div class="result-grid" aria-live="polite">
+      <div class="res res-main">
+        <span class="res-label" id="t3mainlabel">실지급 (2.2% 적용 · 월)</span>
+        <strong id="t3main">3,168,720원</strong>
+      </div>
+      <div class="res">
+        <span class="res-label">지급 총액 (인센티브 합계)</span>
+        <span id="t3pay">3,240,000원</span>
+      </div>
+      <div class="res">
+        <span class="res-label" id="t3taxlabel">원천징수 (2.2% · 월)</span>
+        <span id="t3tax">71,280원</span>
+      </div>
+    </div>
+    <p class="fine" id="t3svc">시술 인센티브: 기준액 8,000,000원 × 40% = 3,200,000원</p>
+    <p class="fine" id="t3prod">제품 인센티브: 기준액 400,000원 × 10% = 40,000원</p>
+    <p class="fine" id="t3burden">할인 부담액 (디자이너 몫, 매장 부담): 0원</p>
+    <p class="fine" id="t3break">원천징수 2.2% = 소득세 64,800원 + 지방소득세 6,480원 (지급 총액 3,240,000원 기준, 10원 미만 절사)</p>
+
+    <div class="cmp">
+      <h3>2.2% vs 3.3% 비교 (월)</h3>
+      <table class="cmp-table">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2.2% (2027년 기본)</th><th scope="col">3.3% (유지 업종·이전 지급분)</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">원천징수</th><td id="t3c22tax">71,280원</td><td id="t3c33tax">106,920원</td></tr>
+          <tr><th scope="row">실지급 (월)</th><td id="t3c22net">3,168,720원</td><td id="t3c33net">3,133,080원</td></tr>
+          <tr><th scope="row">실지급 (연, ×12)</th><td id="t3c22year">38,024,640원</td><td id="t3c33year">37,596,960원</td></tr>
+        </tbody>
+      </table>
+      <p class="diff-line" id="t3diff">2.2% 적용 시 원천징수가 월 35,640원 줄고, 디자이너 실지급은 월 35,640원 늘어요 (연 427,680원).</p>
+    </div>
+
+    <p class="note">디자이너·관리사가 일반 인적용역 사업소득자라면 2027년 지급분부터 2.2%가 적용됩니다. 지명·비지명·건당·고정급 등 정산 방식이 여러 개라면 아래 전체 키트(웹앱)에서 직원별로 계산해 보세요.</p>
+
+    <div class="copy-row">
+      <button type="button" class="copy-btn" id="t3copy">계산 결과 복사 (카톡 붙여넣기용)</button>
+      <span class="copy-state" id="t3copystate" role="status"></span>
+    </div>
+    <textarea class="fallback" id="t3fallback" rows="8" readonly hidden aria-label="복사용 계산 결과"></textarea>
+  </section>
+
+  <!-- ===================== 전체 정산 키트 ===================== -->
+  <section class="kits" id="kits" aria-labelledby="kitsTitle">
+    <div class="kits-head">
+      <h2 id="kitsTitle">전체 정산 키트 보기</h2>
+      <p class="lead">계산은 무료로, 매달 반복되는 장부·정산·신고 준비는 엑셀·구글시트·무설치 웹앱 키트로 통째로 맡겨 보세요. 3개 상품 모두 2026-12-27 크몽 등록·심사 승인 대기 중이며, 승인되면 버튼이 판매 페이지로 연결됩니다.</p>
+    </div>
+    <div class="kit-grid">
+      <article class="kit-card">
+        <span class="kit-tag">프리랜서 · 1인 사업자</span>
+        <h3>2027 프리랜서 장부 엑셀 자동화</h3>
+        <p class="kit-sub">크몽 등록명: 2027 프리랜서 장부 엑셀 자동화(원천징수 2.2)</p>
+        <p class="kit-price"><b>런칭특가 9,000원</b> <s>정가 15,000원</s></p>
+        <ul class="kit-list">
+          <li>500건 매출·경비 장부 (2.2%·3.3%·세금계산서·면세 자동계산)</li>
+          <li>12개월 대시보드·차트, 미수금 추적</li>
+          <li>종합소득세·부가세 예상 세액 시뮬레이션</li>
+          <li>엑셀(2010 이상)·구글시트 호환 · 매크로 없음</li>
+        </ul>
+        <p class="kit-opt">DELUXE 29,000원 (1회 맞춤 세팅) · PREMIUM 99,000원 (맞춤 자동화 대시보드)</p>
+        <button type="button" class="kit-btn" id="kitbtn1">크몽에서 보기 →</button>
+        <p class="kit-status" id="kitstatus1" role="status"></p>
+      </article>
+      <article class="kit-card">
+        <span class="kit-tag">학원 · 교습소 · PT · 뷰티 강사</span>
+        <h3>2027 강사료 정산 엑셀+웹앱</h3>
+        <p class="kit-sub">크몽 등록명: 2027 학원 강사료 정산 엑셀+웹앱(2.2 원천징수)</p>
+        <p class="kit-price"><b>런칭특가 14,000원</b> <s>정가 20,000원</s></p>
+        <ul class="kit-list">
+          <li>엑셀 6시트 + 무설치 웹앱 + 구매자 안내 PDF</li>
+          <li>강사·관리사 정산: 비율제·건당·시급제·고정급, 2.2% vs 3.3% 비교</li>
+          <li>2027-02-10 면세 사업장현황신고 체크리스트 15항목</li>
+          <li>월별 정산표·원천징수영수증 요약 인쇄</li>
+        </ul>
+        <button type="button" class="kit-btn" id="kitbtn2">크몽에서 보기 →</button>
+        <p class="kit-status" id="kitstatus2" role="status"></p>
+      </article>
+      <article class="kit-card">
+        <span class="kit-tag">미용실 · 네일 · 에스테틱</span>
+        <h3>2027 미용실·네일 정산 + 회원권·재방문</h3>
+        <p class="kit-sub">크몽 등록명: 2027 미용실 네일 정산 엑셀+웹앱 회원권 재방문</p>
+        <p class="kit-price"><b>런칭특가 15,000원</b> <s>정가 25,000원</s></p>
+        <ul class="kit-list">
+          <li>엑셀 7시트 + 무설치 웹앱 + 구매자 안내 PDF</li>
+          <li>디자이너 정산: 지명·비지명·할인 부담(매장/디자이너/반반)·고정급</li>
+          <li>회원권 원장(충전·제공·사용·잔액·만료 D-30)</li>
+          <li>재방문 D-day 대시보드 · 2.2% vs 3.3% 절감 비교</li>
+        </ul>
+        <button type="button" class="kit-btn" id="kitbtn3">크몽에서 보기 →</button>
+        <p class="kit-status" id="kitstatus3" role="status"></p>
+      </article>
+    </div>
+    <p class="fine">가격은 2026-12-27 등록 기준 런칭특가입니다. 크몽 심사 승인 후 판매 페이지가 열리며, 승인 전에는 버튼을 눌러도 안내 문구만 표시됩니다.</p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot-law"><b>기준일: 2026-12-27 · 소득세법(법률 제22151호)</b> — 2026-12-22 공포, 2027-01-01 시행. 일반 인적용역 사업소득 원천징수 3.3% → 2.2%(소득세 2% + 지방소득세 0.2%). 2027년 1월 1일 이후 지급분부터 적용되며, 의료보건 용역·보험모집인·방문판매원·음료품 계약배달 판매원 등은 3.3%가 유지됩니다. 일한 날이 아니라 대금을 지급한 날 기준입니다.</p>
+  <p class="foot-warn">교육·참고용 간편 계산기이며 세무·법률 자문이 아닙니다. 실제 원천징수 신고는 국세청·세무 전문가 확인 기준을 따르세요.</p>
+  <p class="foot-meta">입력한 값은 서버로 전송·저장되지 않으며, 이 HTML 파일 하나만으로 오프라인에서도 동작합니다. 외부 스크립트·폰트·광고·쿠키를 사용하지 않습니다. 계산 규칙은 2027 프리랜서 장부 키트·강사 정산 키트·뷰티샵 정산 키트와 동일합니다.</p>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* =====================================================================
+   *  크몽 상품 링크 설정 (승인 후 1분 작업)
+   *  아래 따옴표 안에 승인된 크몽 공개 주소를 넣고 다시 배포하세요.
+   *  비워 두면 버튼 클릭 시 "크몽 심사 중 — 승인 즉시 연결됩니다" 안내만 표시됩니다.
+   *  - track1 (프리랜서 장부):    https://kmong.com/gig/998728
+   *  - track2 (학원 강사 정산):   https://kmong.com/gig/998834
+   *  - track3 (미용실·네일 정산): https://kmong.com/gig/999370
+   * ===================================================================== */
+  const KMONG_URLS = { track1: "", track2: "", track3: "" };
+  var KMONG_PENDING_TEXT = '크몽 심사 중 — 승인 즉시 연결됩니다';
+  var DEFAULT_WH = 2.2;
+  var MAX_MONEY = 999999999999;
+
+  /* ---------------- 공통 숫자 유틸 ---------------- */
+  function toNumber(v) {
+    if (typeof v === 'number') return isFinite(v) ? v : 0;
+    var s = String(v === null || v === undefined ? '' : v).replace(/[,\s]/g, '');
+    if (s === '') return 0;
+    var n = Number(s);
+    return isFinite(n) ? n : 0;
+  }
+  function clampInt(v, min, max) {
+    var n = Math.floor(toNumber(v));
+    if (!(n >= min)) n = min;
+    if (n > max) n = max;
+    return n;
+  }
+  function kmongTarget(key) {
+    var url = (KMONG_URLS && KMONG_URLS[key]) ? String(KMONG_URLS[key]) : '';
+    if (!url) return { ready: false, url: '', message: KMONG_PENDING_TEXT };
+    return { ready: true, url: url, message: '' };
+  }
+
+  /* =====================================================================
+   *  탭 1 — 프리랜서·1인 사업자
+   *  Track 1 장부 키트(demo_calculator.html)와 완전히 같은 규칙
+   *  · 원천징수 = 공급가액 × 원천징수율 (소수 둘째 자리 반올림 후 10원 미만 절사)
+   *    2027년 기본 2.2% = 소득세 2% + 지방소득세 0.2% / 3.3% 유지 업종은 3.3%
+   * ===================================================================== */
+  function t1Withholding(gross, ratePct) {
+    gross = Math.max(0, Math.floor(Number(gross) || 0));
+    var r = Number(ratePct);
+    if (!(r >= 0)) { r = DEFAULT_WH; }
+    var bp = Math.round(r * 100);
+    var rawCents = Math.round(gross * bp / 100);
+    var raw = rawCents / 100;
+    return Math.floor(raw / 10) * 10;
+  }
+  function t1FromGross(gross, ratePct) {
+    gross = Math.max(0, Math.floor(Number(gross) || 0));
+    var r = Number(ratePct);
+    if (!(r >= 0)) { r = DEFAULT_WH; }
+    var tax = t1Withholding(gross, r);
+    var incomeRate = Math.round((r - r / 11) * 10) / 10;
+    var incomeTax = t1Withholding(gross, incomeRate);
+    var localTax = tax - incomeTax;
+    return { gross: gross, ratePct: r, tax: tax, incomeTax: incomeTax, localTax: localTax, net: gross - tax };
+  }
+  function t1Settle(input) {
+    input = input || {};
+    var gross = Math.max(0, Math.floor(toNumber(input.gross)));
+    var count = clampInt(input.count, 0, 99);
+    var ratePct = Number(input.ratePct) === 3.3 ? 3.3 : 2.2;
+    var a = t1FromGross(gross, 2.2);
+    var b = t1FromGross(gross, 3.3);
+    var m22 = {
+      tax: a.tax * count, incomeTax: a.incomeTax * count, localTax: a.localTax * count,
+      net: a.net * count, yearNet: a.net * count * 12
+    };
+    var m33 = {
+      tax: b.tax * count, incomeTax: b.incomeTax * count, localTax: b.localTax * count,
+      net: b.net * count, yearNet: b.net * count * 12
+    };
+    var pick = ratePct === 3.3 ? m33 : m22;
+    return {
+      gross: gross, count: count, ratePct: ratePct, monthGross: gross * count,
+      tax: pick.tax, incomeTax: pick.incomeTax, localTax: pick.localTax, net: pick.net, yearNet: pick.yearNet,
+      m22: m22, m33: m33,
+      diffMonth: m22.net - m33.net,
+      diffYear: (m22.net - m33.net) * 12
+    };
+  }
+
+  /* =====================================================================
+   *  탭 2·3 공통 원천징수
+   *  Track 2·3 웹앱과 완전히 같은 규칙
+   *  · 소득세(2%·3%)와 지방소득세(0.2%·0.3%)를 각각 10원 미만 절사 후 합산
+   * ===================================================================== */
+  var RATE_TABLE = {
+    '2.2': { total: 2.2, inc: 20, loc: 2 },
+    '3.3': { total: 3.3, inc: 30, loc: 3 }
+  };
+  function taxPart(gross, tenths, useFloor) {
+    var milli = Math.round(gross) * tenths;
+    if (useFloor !== false) return Math.floor(milli / 10000) * 10;
+    return Math.floor((milli + 500) / 1000);
+  }
+  function withholdingSplit(gross, whType, useFloor) {
+    var g = Math.max(0, Math.round(toNumber(gross)));
+    var r = RATE_TABLE[whType] || RATE_TABLE['2.2'];
+    if (g <= 0) return { ratePct: r.total, incomeTax: 0, localTax: 0, total: 0, net: 0 };
+    var inc = taxPart(g, r.inc, useFloor);
+    var loc = taxPart(g, r.loc, useFloor);
+    return { ratePct: r.total, incomeTax: inc, localTax: loc, total: inc + loc, net: g - inc - loc };
+  }
+
+  /* =====================================================================
+   *  탭 2 — 학원·교습소·PT 강사
+   *  Track 2 강사·관리사 정산 앱과 같은 규칙
+   *  · 1인당 세전 = roundQty(수업시간, 시급) → 1인당 원천징수 후 × 강사 수
+   * ===================================================================== */
+  function t2RoundQty(qty, unit) {
+    var qt = Math.round(toNumber(qty) * 10);
+    var ut = Math.round(toNumber(unit));
+    if (qt <= 0 || ut <= 0) return 0;
+    return Math.floor((qt * ut + 5) / 10);
+  }
+  function t2RoundPct(base, pctTenths) {
+    var t = Math.round(toNumber(pctTenths));
+    if (t <= 0) return 0;
+    return Math.floor((base * t + 500) / 1000);
+  }
+  function t2Settle(input) {
+    input = input || {};
+    var n = clampInt(input.instructors, 0, 50);
+    var hours = Math.max(0, toNumber(input.hours));
+    var hourly = Math.max(0, Math.round(toNumber(input.hourly)));
+    var useFloor = input.useFloor !== false;
+    var perGross = t2RoundQty(hours, hourly);
+    var w22 = withholdingSplit(perGross, '2.2', useFloor);
+    var w33 = withholdingSplit(perGross, '3.3', useFloor);
+    var totalGross = perGross * n;
+    var wh22 = w22.total * n, wh33 = w33.total * n;
+    return {
+      instructors: n, hours: hours, hourly: hourly, perGross: perGross, totalGross: totalGross,
+      incomeTax22: w22.incomeTax * n, localTax22: w22.localTax * n,
+      incomeTax33: w33.incomeTax * n, localTax33: w33.localTax * n,
+      wh22: wh22, wh33: wh33,
+      net22: totalGross - wh22, net33: totalGross - wh33,
+      diffMonth: wh33 - wh22, diffYear: (wh33 - wh22) * 12
+    };
+  }
+  function t2Deadline(todayStr) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(todayStr || ''));
+    var now = new Date();
+    var y, mo, d;
+    if (m) { y = Number(m[1]); mo = Number(m[2]); d = Number(m[3]); }
+    else { y = now.getFullYear(); mo = now.getMonth() + 1; d = now.getDate(); }
+    var todayUTC = Date.UTC(y, mo - 1, d);
+    var targetYear = (mo < 2 || (mo === 2 && d <= 10)) ? y : y + 1;
+    var targetUTC = Date.UTC(targetYear, 1, 10);
+    var days = Math.round((targetUTC - todayUTC) / 86400000);
+    return { date: targetYear + '-02-10', year: targetYear, days: days, dday: days === 0 };
+  }
+
+  /* =====================================================================
+   *  탭 3 — 미용실·네일·에스테틱
+   *  Track 3 뷰티샵 정산 앱의 computeSale·withholding 과 같은 규칙
+   *  · M = max(0, 시술가 − 할인 + 환불), N = 재료비, O = M − N
+   *  · Q = max(0, (시술가 + 환불) − 할인×부담계수 − 재료비), 인센티브 = roundPct(Q, 요율)
+   *  · 부담계수: 매장 0 / 디자이너 1 / 반반 0.5
+   * ===================================================================== */
+  function t3CoefOf(owner) {
+    if (owner === '디자이너') return 1;
+    if (owner === '반반') return 0.5;
+    return 0;
+  }
+  function t3RoundPct(base, pctTenths) {
+    var t = Math.round(toNumber(pctTenths));
+    if (t <= 0 || base <= 0) return 0;
+    return Math.floor((base * t + 500) / 1000);
+  }
+  function t3ComputeSale(sale, ratePct) {
+    sale = sale || {};
+    var J = Math.max(0, Math.round(toNumber(sale.price)));
+    var mat = Math.max(0, Math.round(toNumber(sale.mat)));
+    var K = toNumber(sale.disc);
+    var L = toNumber(sale.refund);
+    var M = Math.max(0, J - K + L);
+    var N = (M <= 0 || L < 0) ? 0 : mat;
+    var O = M - N;
+    var coef = t3CoefOf(sale.owner);
+    var Q = M <= 0 ? 0 : Math.max(0, (J + L) - K * coef - N);
+    var R = toNumber(ratePct);
+    var S = t3RoundPct(Q, R * 10);
+    var T = M <= 0 ? 0 : K * coef;
+    return { J: J, K: K, L: L, M: M, N: N, O: O, Q: Q, R: R, S: S, T: T, coef: coef };
+  }
+  function t3Settle(input) {
+    input = input || {};
+    var owner = (input.owner === '디자이너' || input.owner === '반반') ? input.owner : '매장';
+    var svcRate = Math.max(0, Math.min(100, toNumber(input.serviceRatePct)));
+    var prodRate = Math.max(0, Math.min(100, toNumber(input.productRatePct)));
+    var svc = t3ComputeSale({ price: input.serviceSales, mat: input.serviceMat, disc: input.discount, refund: 0, owner: owner, cat: '서비스' }, svcRate);
+    var prod = t3ComputeSale({ price: input.productSales, mat: input.productMat, disc: 0, refund: 0, owner: '매장', cat: '제품' }, prodRate);
+    var pay = svc.S + prod.S;
+    var w22 = withholdingSplit(pay, '2.2', true);
+    var w33 = withholdingSplit(pay, '3.3', true);
+    return {
+      owner: owner, service: svc, product: prod, pay: pay,
+      wh22: w22.total, wh33: w33.total, income22: w22.incomeTax, local22: w22.localTax,
+      net22: pay - w22.total, net33: pay - w33.total,
+      diffMonth: w33.total - w22.total, diffYear: (w33.total - w22.total) * 12,
+      discountBurden: svc.T
+    };
+  }
+
+  /* ---------------- 순수 계산 코어 공개 (DOM 없이도 검증 가능) ---------------- */
+  var Core = {
+    KMONG_URLS: KMONG_URLS,
+    toNumber: toNumber,
+    kmongTarget: kmongTarget,
+    t1Withholding: t1Withholding, t1FromGross: t1FromGross, t1Settle: t1Settle,
+    taxPart: taxPart, t2Withholding: withholdingSplit, t2RoundQty: t2RoundQty, t2RoundPct: t2RoundPct,
+    t2Settle: t2Settle, t2Deadline: t2Deadline,
+    t3CoefOf: t3CoefOf, t3RoundPct: t3RoundPct, t3ComputeSale: t3ComputeSale, t3Settle: t3Settle
+  };
+  if (typeof window !== 'undefined') { window.HubCore = Core; }
+  if (typeof document === 'undefined') { return; }
+
+  /* =====================================================================
+   *  여기부터 DOM 앱 (숫자 입력 → 즉시 계산 → 복사 버튼)
+   * ===================================================================== */
+  function $(id) { return document.getElementById(id); }
+  function fmtNum(n) {
+    var v = Math.round(Number(n) || 0);
+    var sign = v < 0 ? '-' : '';
+    var s = String(Math.abs(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return sign + s;
+  }
+  function won(n) { return fmtNum(n) + '원'; }
+  function fmtPctNum(v) { var n = Number(v) || 0; return String(Math.round(n * 100) / 100); }
+  function todayISO() {
+    var d = new Date();
+    var mm = d.getMonth() + 1, dd = d.getDate();
+    return d.getFullYear() + '-' + (mm < 10 ? '0' : '') + mm + '-' + (dd < 10 ? '0' : '') + dd;
+  }
+  function ddayLabel(dl) { return dl.days === 0 ? 'D-DAY' : 'D-' + dl.days; }
+
+  var s1 = { ratePct: 2.2, gross: 3000000, count: 1 };
+  var s2 = { instructors: 3, hours: 60, hourly: 30000 };
+  var s3 = { serviceSales: 8000000, serviceRatePct: 40, productSales: 400000, productRatePct: 10, discount: 100000, serviceMat: 0, productMat: 0, owner: '매장' };
+
+  /* ---------------- 탭 1 렌더 ---------------- */
+  function render1() {
+    var r = t1Settle(s1);
+    var is33 = r.ratePct === 3.3;
+    $('t1mainlabel').textContent = '실수령액 (' + (is33 ? '3.3%' : '2.2%') + ' 적용 · 월)';
+    $('t1main').textContent = won(r.net);
+    $('t1monthgross').textContent = won(r.monthGross);
+    $('t1taxlabel').textContent = '원천징수 ' + (is33 ? '3.3%' : '2.2%') + ' (월)';
+    $('t1monthtax').textContent = won(r.tax);
+    $('t1break').textContent = '구성: 소득세 ' + (is33 ? '3.0' : '2.0') + '% ' + won(r.incomeTax) +
+      ' + 지방소득세 ' + (is33 ? '0.3' : '0.2') + '% ' + won(r.localTax) + ' (합산 후 10원 미만 절사)';
+    $('t1c22tax').textContent = won(r.m22.tax);
+    $('t1c33tax').textContent = won(r.m33.tax);
+    $('t1c22net').textContent = won(r.m22.net);
+    $('t1c33net').textContent = won(r.m33.net);
+    $('t1c22year').textContent = won(r.m22.yearNet);
+    $('t1c33year').textContent = won(r.m33.yearNet);
+    var diffTxt;
+    if (r.monthGross <= 0) {
+      diffTxt = '금액을 입력하면 2.2%와 3.3%의 차이를 보여드려요.';
+    } else if (r.diffMonth > 0) {
+      diffTxt = '2.2% 적용 시 3.3%보다 월 ' + won(r.diffMonth) + ' · 연 ' + won(r.diffYear) + ' 더 받아요.';
+    } else {
+      diffTxt = '2.2%와 3.3%의 차액이 없어요.';
+    }
+    $('t1diff').textContent = diffTxt;
+  }
+  function setRate1(ratePct) {
+    s1.ratePct = ratePct === 3.3 ? 3.3 : 2.2;
+    var is22 = s1.ratePct === 2.2;
+    $('t1rate22').className = is22 ? 'seg-btn active' : 'seg-btn';
+    $('t1rate33').className = is22 ? 'seg-btn' : 'seg-btn active';
+    $('t1rate22').setAttribute('aria-pressed', is22 ? 'true' : 'false');
+    $('t1rate33').setAttribute('aria-pressed', is22 ? 'false' : 'true');
+    render1();
+  }
+
+  /* ---------------- 탭 2 렌더 ---------------- */
+  function renderDeadline() {
+    var dl = t2Deadline(todayISO());
+    $('t2ddaydate').textContent = dl.date;
+    $('t2ddaybadge').textContent = ddayLabel(dl);
+    if (dl.days === 0) {
+      $('t2ddaytext').textContent = '오늘이 면세 사업장현황신고 마감일(' + dl.date + ')이에요. 학원·교습소 등 교육서비스 면세사업자는 매년 2월 10일까지 전년도 수입금액을 신고합니다(소득세법 제78조).';
+    } else {
+      $('t2ddaytext').textContent = '다음 면세 사업장현황신고 마감까지 ' + dl.days + '일 남았어요. 학원·교습소 등 교육서비스 면세사업자는 매년 2월 10일까지 전년도 수입금액을 신고합니다(소득세법 제78조). 과세 사업장은 부가가치세 신고 일정을 따로 확인하세요.';
+    }
+  }
+  function render2() {
+    var r = t2Settle(s2);
+    var n = r.instructors;
+    $('t2mainlabel').textContent = '실지급 총액 (2.2% 적용 · 월)';
+    $('t2main').textContent = won(r.net22);
+    $('t2gross').textContent = won(r.totalGross);
+    $('t2taxlabel').textContent = '원천징수 합계 (2.2% · 월)';
+    $('t2tax').textContent = won(r.wh22);
+    $('t2break').textContent = '강사 1인당 세전 ' + won(r.perGross) + ' × ' + n + '명 → 2.2% 기준 1인당 소득세 ' +
+      won(n > 0 ? r.incomeTax22 / n : 0) + ' + 지방소득세 ' + won(n > 0 ? r.localTax22 / n : 0) +
+      ' = 원천징수 ' + won(n > 0 ? r.wh22 / n : 0) + ' (1인당, 10원 미만 절사)';
+    $('t2c22gross').textContent = won(r.totalGross);
+    $('t2c33gross').textContent = won(r.totalGross);
+    $('t2c22tax').textContent = won(r.wh22);
+    $('t2c33tax').textContent = won(r.wh33);
+    $('t2c22net').textContent = won(r.net22);
+    $('t2c33net').textContent = won(r.net33);
+    $('t2c22year').textContent = won(r.net22 * 12);
+    $('t2c33year').textContent = won(r.net33 * 12);
+    var diffTxt;
+    if (r.totalGross <= 0) {
+      diffTxt = '강사 수·수업시간·시급을 입력하면 2.2%와 3.3%의 차이를 보여드려요.';
+    } else {
+      diffTxt = '2.2% 적용 시 원천징수가 월 ' + won(r.diffMonth) + ' 줄고, 강사 실지급은 월 ' + won(r.diffMonth) + ' 늘어요 (연 ' + won(r.diffYear) + '). 지급 총액(세전)은 같습니다.';
+    }
+    $('t2diff').textContent = diffTxt;
+    renderDeadline();
+  }
+
+  /* ---------------- 탭 3 렌더 ---------------- */
+  function render3() {
+    var r = t3Settle(s3);
+    var svc = r.service, prod = r.product;
+    $('t3mainlabel').textContent = '실지급 (2.2% 적용 · 월)';
+    $('t3main').textContent = won(r.net22);
+    $('t3pay').textContent = won(r.pay);
+    $('t3taxlabel').textContent = '원천징수 (2.2% · 월)';
+    $('t3tax').textContent = won(r.wh22);
+    $('t3svc').textContent = '시술 인센티브: 기준액 ' + won(svc.Q) + ' × ' + fmtPctNum(s3.serviceRatePct) + '% = ' + won(svc.S);
+    $('t3prod').textContent = '제품 인센티브: 기준액 ' + won(prod.Q) + ' × ' + fmtPctNum(s3.productRatePct) + '% = ' + won(prod.S);
+    $('t3burden').textContent = '할인 부담액 (디자이너 몫, ' + r.owner + ' 부담): ' + won(r.discountBurden);
+    $('t3break').textContent = '원천징수 2.2% = 소득세 ' + won(r.income22) + ' + 지방소득세 ' + won(r.local22) + ' (지급 총액 ' + won(r.pay) + ' 기준, 10원 미만 절사)';
+    $('t3c22tax').textContent = won(r.wh22);
+    $('t3c33tax').textContent = won(r.wh33);
+    $('t3c22net').textContent = won(r.net22);
+    $('t3c33net').textContent = won(r.net33);
+    $('t3c22year').textContent = won(r.net22 * 12);
+    $('t3c33year').textContent = won(r.net33 * 12);
+    var diffTxt;
+    if (r.pay <= 0) {
+      diffTxt = '매출과 요율을 입력하면 2.2%와 3.3%의 차이를 보여드려요.';
+    } else {
+      diffTxt = '2.2% 적용 시 원천징수가 월 ' + won(r.diffMonth) + ' 줄고, 디자이너 실지급은 월 ' + won(r.diffMonth) + ' 늘어요 (연 ' + won(r.diffYear) + ').';
+    }
+    $('t3diff').textContent = diffTxt;
+  }
+  function setOwner(owner) {
+    s3.owner = (owner === '디자이너' || owner === '반반') ? owner : '매장';
+    var ids = ['t3owner0', 't3owner1', 't3owner2'];
+    var vals = ['매장', '디자이너', '반반'];
+    for (var i = 0; i < ids.length; i++) {
+      var on = vals[i] === s3.owner;
+      $(ids[i]).className = on ? 'seg-btn active' : 'seg-btn';
+      $(ids[i]).setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    render3();
+  }
+
+  /* ---------------- 복사용 텍스트 ---------------- */
+  function buildCopy1() {
+    var r = t1Settle(s1);
+    var lines = [];
+    lines.push('[2027 원천징수 ' + (r.ratePct === 3.3 ? '3.3%' : '2.2%') + ' 실수령 계산]');
+    lines.push('· 세전 계약금: ' + won(r.gross) + ' × 월 ' + r.count + '건 = 월 ' + won(r.monthGross));
+    lines.push('· 원천징수: 월 ' + won(r.tax) + ' (소득세 ' + won(r.incomeTax) + ' + 지방소득세 ' + won(r.localTax) + ')');
+    lines.push('· 실수령액: 월 ' + won(r.net) + ' / 연 ' + won(r.yearNet));
+    lines.push('· 2.2% vs 3.3%: 월 원천징수 ' + won(r.m22.tax) + ' vs ' + won(r.m33.tax) + ' → 연 차이 ' + won(r.diffYear));
+    lines.push('※ 기준일 2026-12-27 · 소득세법(법률 제22151호) · 교육·참고용 계산기');
+    return lines.join('\n');
+  }
+  function buildCopy2() {
+    var r = t2Settle(s2);
+    var dl = t2Deadline(todayISO());
+    var lines = [];
+    lines.push('[2027 강사료 2.2% 정산 비교]');
+    lines.push('· 강사 ' + r.instructors + '명 × 월 ' + fmtPctNum(r.hours) + '시간 × 시급 ' + won(r.hourly) + ' = 1인당 ' + won(r.perGross));
+    lines.push('· 지급 총액(세전): 월 ' + won(r.totalGross));
+    lines.push('· 2.2% 적용: 원천징수 ' + won(r.wh22) + ' → 실지급 ' + won(r.net22));
+    lines.push('· 3.3% 적용: 원천징수 ' + won(r.wh33) + ' → 실지급 ' + won(r.net33));
+    lines.push('· 차액: 월 ' + won(r.diffMonth) + ' (연 ' + won(r.diffYear) + ')');
+    lines.push('· 면세 사업장현황신고 마감: ' + dl.date + ' (' + ddayLabel(dl) + ')');
+    lines.push('※ 기준일 2026-12-27 · 소득세법(법률 제22151호) · 교육·참고용 계산기');
+    return lines.join('\n');
+  }
+  function buildCopy3() {
+    var r = t3Settle(s3);
+    var lines = [];
+    lines.push('[2027 뷰티샵 디자이너 정산 비교]');
+    lines.push('· 시술 매출 ' + won(r.service.J) + ' · 할인 ' + won(r.service.K) + '(' + r.owner + ' 부담) · 재료비 ' + won(r.service.N) + ' · 인센티브율 ' + fmtPctNum(s3.serviceRatePct) + '%');
+    lines.push('· 시술 인센티브: ' + won(r.service.S) + ' / 제품 인센티브: ' + won(r.product.S));
+    lines.push('· 지급 총액(인센티브): ' + won(r.pay));
+    lines.push('· 2.2% 적용: 원천징수 ' + won(r.wh22) + ' → 실지급 ' + won(r.net22));
+    lines.push('· 3.3% 적용: 원천징수 ' + won(r.wh33) + ' → 실지급 ' + won(r.net33));
+    lines.push('· 차액: 월 ' + won(r.diffMonth) + ' (연 ' + won(r.diffYear) + ') · 할인 부담액(디자이너 몫) ' + won(r.discountBurden));
+    lines.push('※ 기준일 2026-12-27 · 소득세법(법률 제22151호) · 교육·참고용 계산기');
+    return lines.join('\n');
+  }
+
+  function copyFor(builder, stateId, fallbackId) {
+    var text = builder();
+    var stateEl = $(stateId), fb = $(fallbackId);
+    function done(ok) {
+      if (ok) {
+        stateEl.textContent = '복사됐어요. 카카오톡에 붙여넣기 하세요.';
+        if (fb) { fb.hidden = true; fb.value = ''; }
+      } else {
+        stateEl.textContent = '자동 복사가 안 돼요. 아래 내용을 길게 눌러 전체 선택한 뒤 복사해 주세요.';
+        if (fb) {
+          fb.value = text;
+          fb.hidden = false;
+          try { fb.focus(); fb.select(); } catch (e) { /* 선택 미지원 브라우저 */ }
+        }
+      }
+    }
+    function legacy() {
+      var ok = false;
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        if (ta.setSelectionRange) { ta.setSelectionRange(0, text.length); }
+        ok = (typeof document.execCommand === 'function') ? !!document.execCommand('copy') : false;
+        document.body.removeChild(ta);
+      } catch (e) { ok = false; }
+      done(ok);
+    }
+    try {
+      if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { legacy(); });
+      } else {
+        legacy();
+      }
+    } catch (e) { legacy(); }
+  }
+
+  /* ---------------- 입력 바인딩 ---------------- */
+  function bindMoney(id, obj, key, maxDigits, onChange) {
+    var el = $(id);
+    el.value = fmtNum(obj[key]);
+    el.addEventListener('input', function () {
+      var d = String(el.value || '').replace(/[^0-9]/g, '').slice(0, maxDigits || 12);
+      var v = d ? Math.min(Number(d), MAX_MONEY) : 0;
+      el.value = d ? fmtNum(v) : '';
+      obj[key] = v;
+      onChange();
+    });
+    el.addEventListener('focus', function () { try { el.select(); } catch (e) { /* noop */ } });
+    el.addEventListener('blur', function () { el.value = fmtNum(obj[key]); onChange(); });
+  }
+  function bindInt(id, obj, key, min, max, onChange) {
+    var el = $(id);
+    el.value = String(obj[key]);
+    el.addEventListener('input', function () {
+      var d = String(el.value || '').replace(/[^0-9]/g, '').slice(0, 4);
+      obj[key] = d ? Number(d) : 0;
+      el.value = d;
+      onChange();
+    });
+    el.addEventListener('blur', function () {
+      obj[key] = clampInt(obj[key], min, max);
+      el.value = String(obj[key]);
+      onChange();
+    });
+  }
+  function bindDecimal(id, obj, key, min, max, onChange) {
+    var el = $(id);
+    el.value = fmtPctNum(obj[key]);
+    el.addEventListener('input', function () {
+      var d = String(el.value || '').replace(/[^0-9.]/g, '');
+      var i = d.indexOf('.');
+      if (i >= 0) { d = d.slice(0, i + 1) + d.slice(i + 1).replace(/\./g, ''); }
+      var v = (d === '' || d === '.') ? 0 : Number(d);
+      if (!isFinite(v)) { v = 0; }
+      if (v > max) { v = max; d = String(max); }
+      if (v < min) { v = min; }
+      el.value = d;
+      obj[key] = v;
+      onChange();
+    });
+    el.addEventListener('blur', function () {
+      obj[key] = Math.max(min, Math.min(max, toNumber(obj[key])));
+      el.value = fmtPctNum(obj[key]);
+      onChange();
+    });
+  }
+  function bindStepper(minusId, plusId, obj, key, min, max, inputId, onChange) {
+    $(minusId).addEventListener('click', function () {
+      obj[key] = clampInt(obj[key] - 1, min, max);
+      $(inputId).value = String(obj[key]);
+      onChange();
+    });
+    $(plusId).addEventListener('click', function () {
+      obj[key] = clampInt(obj[key] + 1, min, max);
+      $(inputId).value = String(obj[key]);
+      onChange();
+    });
+  }
+  function bindChips(selector, obj, key, onChange) {
+    var els = document.querySelectorAll(selector);
+    for (var i = 0; i < els.length; i++) {
+      (function (el) {
+        el.addEventListener('click', function () {
+          var v = Number(el.getAttribute('data-value')) || 0;
+          var inpId = el.getAttribute('data-input');
+          obj[key] = v;
+          if (inpId) { var inp = $(inpId); if (inp) { inp.value = fmtNum(v); } }
+          onChange();
+        });
+      })(els[i]);
+    }
+  }
+
+  /* ---------------- 탭 전환 / 크몽 버튼 ---------------- */
+  function setTab(n) {
+    for (var i = 1; i <= 3; i++) {
+      var on = i === n;
+      var btn = $('tab' + i), panel = $('panel' + i);
+      btn.className = on ? 'tab-btn active' : 'tab-btn';
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+      panel.hidden = !on;
+    }
+  }
+  function bindKits() {
+    var rows = [['kitbtn1', 'kitstatus1', 'track1'], ['kitbtn2', 'kitstatus2', 'track2'], ['kitbtn3', 'kitstatus3', 'track3']];
+    for (var i = 0; i < rows.length; i++) {
+      (function (btnId, statusId, key) {
+        $(btnId).addEventListener('click', function () {
+          var t = kmongTarget(key);
+          var st = $(statusId);
+          if (t.ready) {
+            st.textContent = '';
+            if (typeof window !== 'undefined' && typeof window.open === 'function') {
+              window.open(t.url, '_blank', 'noopener');
+            }
+          } else {
+            st.textContent = t.message;
+          }
+        });
+      })(rows[i][0], rows[i][1], rows[i][2]);
+    }
+  }
+
+  /* ---------------- 초기화 ---------------- */
+  function init() {
+    $('tab1').addEventListener('click', function () { setTab(1); });
+    $('tab2').addEventListener('click', function () { setTab(2); });
+    $('tab3').addEventListener('click', function () { setTab(3); });
+    setTab(1);
+
+    // 탭 1
+    $('t1rate22').addEventListener('click', function () { setRate1(2.2); });
+    $('t1rate33').addEventListener('click', function () { setRate1(3.3); });
+    bindMoney('t1gross', s1, 'gross', 12, render1);
+    bindInt('t1count', s1, 'count', 1, 99, render1);
+    bindStepper('t1minus', 't1plus', s1, 'count', 1, 99, 't1count', render1);
+    bindChips('.t1chip', s1, 'gross', render1);
+    setRate1(2.2);
+
+    // 탭 2
+    bindInt('t2n', s2, 'instructors', 1, 50, render2);
+    bindStepper('t2nminus', 't2nplus', s2, 'instructors', 1, 50, 't2n', render2);
+    bindDecimal('t2h', s2, 'hours', 0, 744, render2);
+    bindMoney('t2w', s2, 'hourly', 9, render2);
+    bindChips('.t2chip', s2, 'hourly', render2);
+    render2();
+
+    // 탭 3
+    bindMoney('t3sales', s3, 'serviceSales', 12, render3);
+    bindDecimal('t3rate', s3, 'serviceRatePct', 0, 100, render3);
+    bindMoney('t3psales', s3, 'productSales', 12, render3);
+    bindDecimal('t3prate', s3, 'productRatePct', 0, 100, render3);
+    bindMoney('t3disc', s3, 'discount', 12, render3);
+    bindMoney('t3mat', s3, 'serviceMat', 12, render3);
+    bindMoney('t3pmat', s3, 'productMat', 12, render3);
+    $('t3owner0').addEventListener('click', function () { setOwner('매장'); });
+    $('t3owner1').addEventListener('click', function () { setOwner('디자이너'); });
+    $('t3owner2').addEventListener('click', function () { setOwner('반반'); });
+    render3();
+
+    // 복사 버튼
+    $('t1copy').addEventListener('click', function () { copyFor(buildCopy1, 't1copystate', 't1fallback'); });
+    $('t2copy').addEventListener('click', function () { copyFor(buildCopy2, 't2copystate', 't2fallback'); });
+    $('t3copy').addEventListener('click', function () { copyFor(buildCopy3, 't3copystate', 't3fallback'); });
+
+    // 크몽 상품 버튼 (KMONG_URLS 가 비어 있으면 안내 문구만 표시)
+    bindKits();
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
