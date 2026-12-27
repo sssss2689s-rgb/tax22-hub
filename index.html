@@ -1397,7 +1397,36 @@
     }
   }
 
-  /* ---------------- 탭 전환 / 크몽 버튼 ---------------- */
+  /* ---------------- 탭 전환 / 해시 딥링크 / 크몽 버튼 ---------------- */
+  /* URL 해시로 특정 탭을 바로 연다: #tab1|#freelancer, #tab2|#instructor, #tab3|#beauty */
+  var HASH_TAB = { tab1: 1, freelancer: 1, tab2: 2, instructor: 2, tab3: 3, beauty: 3 };
+  function parseHashTab(hash) {
+    var h = String(hash || '').replace(/^#/, '');
+    try { h = decodeURIComponent(h); } catch (e) { /* 잘못된 인코딩은 원문 그대로 읽는다 */ }
+    h = h.replace(/\s+/g, '').replace(/\/+$/, '').toLowerCase();
+    return HASH_TAB[h] || 0;
+  }
+  function currentHash() {
+    try {
+      return (typeof window !== 'undefined' && window.location && window.location.hash) ? String(window.location.hash) : '';
+    } catch (e) { return ''; }
+  }
+  function writeTabHash(n) {
+    try {
+      if (typeof window !== 'undefined' && window.history && typeof window.history.replaceState === 'function') {
+        window.history.replaceState(null, '', '#tab' + n);
+      }
+    } catch (e) { /* replaceState를 막는 환경에서는 해시 갱신을 건너뛴다 */ }
+  }
+  function applyHashTab() {
+    var n = parseHashTab(currentHash());
+    if (n) { setTab(n); }
+    return n;
+  }
+  function selectTab(n) {
+    setTab(n);
+    writeTabHash(n);
+  }
   function setTab(n) {
     for (var i = 1; i <= 3; i++) {
       var on = i === n;
@@ -1429,10 +1458,13 @@
 
   /* ---------------- 초기화 ---------------- */
   function init() {
-    $('tab1').addEventListener('click', function () { setTab(1); });
-    $('tab2').addEventListener('click', function () { setTab(2); });
-    $('tab3').addEventListener('click', function () { setTab(3); });
-    setTab(1);
+    $('tab1').addEventListener('click', function () { selectTab(1); });
+    $('tab2').addEventListener('click', function () { selectTab(2); });
+    $('tab3').addEventListener('click', function () { selectTab(3); });
+    if (applyHashTab() === 0) { setTab(1); }
+    if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+      window.addEventListener('hashchange', function () { applyHashTab(); });
+    }
 
     // 탭 1
     $('t1rate22').addEventListener('click', function () { setRate1(2.2); });
