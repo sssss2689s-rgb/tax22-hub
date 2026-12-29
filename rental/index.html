@@ -783,7 +783,10 @@ var KMONG_PENDING_TEXT = "크몽 등록 준비 중 — 승인 즉시 연결됩�
     }
 
     var mb = $("missBox");
-    if (res.H === L.T_TARGET && missNames.length > 0) {
+    if (res.H === L.T_CHECK) {
+      mb.className = "missbox off";
+      mb.textContent = "계약 정보를 입력하면 누락 항목이 여기에 표시됩니다.";
+    } else if (res.H === L.T_TARGET && missNames.length > 0) {
       mb.className = "missbox";
       mb.textContent = "누락 항목 " + missNames.length + "개: " + missNames.join(", ");
     } else if (res.H === L.T_TARGET) {
