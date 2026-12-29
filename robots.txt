@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sssss2689s-rgb.github.io/tax22-hub/sitemap.xml
