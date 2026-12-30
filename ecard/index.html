@@ -352,7 +352,7 @@ details.adv p{margin:8px 0 0}
     <div class="price"><b>런칭 12,000원</b><span>정가 19,000원</span></div>
     <button class="btn primary" id="ctaBottom" type="button">크몽에서 받기 →</button>
     <p class="kit-status" id="ctaStatus" role="status"></p>
-    <p class="mini">크몽 상품번호 #1004621 · 승인 전에는 버튼을 눌러도 안내 문구만 표시됩니다. 가격은 런칭특가 기준이며 바뀔 수 있습니다. 이 무료 자가진단은 계속 무료로 사용할 수 있습니다.</p>
+    <p class="mini">크몽 상품번호 #1004621 · 판매중 · 버튼을 누르면 크몽 상품 페이지가 새 탭으로 열립니다. 가격은 런칭특가 기준이며 바뀔 수 있습니다. 이 무료 자가진단은 계속 무료로 사용할 수 있습니다.</p>
   </section>
 
   <footer class="foot">
@@ -366,8 +366,8 @@ details.adv p{margin:8px 0 0}
 <script>
 /* 2027 건설근로자 전자카드 단말기 무료 간이 자가진단 (외부 요청 0건)
    · 판정 로직은 엑셀 키트(02_현장별_자가진단) 수식·오프라인 웹앱과 동일합니다.
-   · 크몽 승인 후 아래 KMONG_URLS.track4 값만 채워 다시 배포하면 버튼이 연결됩니다. */
-const KMONG_URLS = { track4: "" };
+   · 크몽 판매중(#1004621) — 아래 KMONG_URLS.track4 주소로 버튼이 연결됩니다. */
+const KMONG_URLS = { track4: "https://kmong.com/gig/1004621" };
 var KMONG_PENDING_TEXT = "크몽 심사 중 — 승인 즉시 연결됩니다";
 (function () {
   "use strict";
