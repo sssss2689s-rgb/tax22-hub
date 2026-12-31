@@ -461,6 +461,7 @@
   }
   .kit-btn:hover { background: var(--indigo); color: #fff; }
   .kit-status { margin: 8px 0 0; min-height: 18px; font-size: 12.5px; font-weight: 700; color: var(--amber); }
+  .kit-mini { margin: 4px 0 0; font-size: 12px; color: var(--muted); line-height: 1.55; }
 
   /* ---------- 다른 무료 진단 도구 (상호 링크) ---------- */
   .xtools { margin-top: 22px; }
@@ -839,7 +840,7 @@
   <section class="kits" id="kits" aria-labelledby="kitsTitle">
     <div class="kits-head">
       <h2 id="kitsTitle">전체 정산 키트 보기</h2>
-      <p class="lead">계산은 무료로, 매달 반복되는 장부·정산·신고 준비는 엑셀·구글시트·무설치 웹앱 키트로 통째로 맡겨 보세요. 3개 상품 모두 2026-12-27 크몽 등록·심사 승인 대기 중이며, 승인되면 버튼이 판매 페이지로 연결됩니다.</p>
+      <p class="lead">계산은 무료로, 매달 반복되는 장부·정산·신고 준비는 엑셀·구글시트·무설치 웹앱 키트로 통째로 맡겨 보세요. 미용실·네일·에스테틱 키트는 크몽에서 판매 중이고, 프리랜서·강사 키트 2종은 2026-12-27 크몽 등록·심사 승인 대기 중입니다. 승인되면 버튼이 판매 페이지로 연결됩니다.</p>
     </div>
     <div class="kit-grid">
       <article class="kit-card">
@@ -884,9 +885,10 @@
         </ul>
         <button type="button" class="kit-btn" id="kitbtn3">크몽에서 보기 →</button>
         <p class="kit-status" id="kitstatus3" role="status"></p>
+        <p class="kit-mini">크몽 상품번호 #999370 · 판매중</p>
       </article>
     </div>
-    <p class="fine">가격은 2026-12-27 등록 기준 런칭특가입니다. 크몽 심사 승인 후 판매 페이지가 열리며, 승인 전에는 버튼을 눌러도 안내 문구만 표시됩니다.</p>
+    <p class="fine">가격은 2026-12-27 등록 기준 런칭특가입니다. 미용실·네일 키트(크몽 #999370)는 판매중이며 버튼을 누르면 크몽 상품 페이지가 새 탭으로 열립니다. 프리랜서·강사 키트 2종은 크몽 심사 승인 대기 중이라 승인 전에는 버튼을 눌러도 안내 문구만 표시됩니다.</p>
   </section>
 
   <!-- ===================== 다른 무료 진단 도구 (상호 링크·상대 경로) ===================== -->
@@ -923,11 +925,11 @@
    *  크몽 상품 링크 설정 (승인 후 1분 작업)
    *  아래 따옴표 안에 승인된 크몽 공개 주소를 넣고 다시 배포하세요.
    *  비워 두면 버튼 클릭 시 "크몽 심사 중 — 승인 즉시 연결됩니다" 안내만 표시됩니다.
-   *  - track1 (프리랜서 장부):    https://kmong.com/gig/998728
-   *  - track2 (학원 강사 정산):   https://kmong.com/gig/998834
-   *  - track3 (미용실·네일 정산): https://kmong.com/gig/999370
+   *  - track1 (프리랜서 장부):    https://kmong.com/gig/998728  (승인 대기 — 빈 값 유지)
+   *  - track2 (학원 강사 정산):   https://kmong.com/gig/998834  (승인 대기 — 빈 값 유지)
+   *  - track3 (미용실·네일 정산): https://kmong.com/gig/999370  (판매중 · 2026-12-31 승인 — 연결됨)
    * ===================================================================== */
-  const KMONG_URLS = { track1: "", track2: "", track3: "" };
+  const KMONG_URLS = { track1: "", track2: "", track3: "https://kmong.com/gig/999370" };
   var KMONG_PENDING_TEXT = '크몽 심사 중 — 승인 즉시 연결됩니다';
   var DEFAULT_WH = 2.2;
   var MAX_MONEY = 999999999999;
